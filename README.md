@@ -21,6 +21,21 @@ Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter No
 4. Chose 3 clusters using the Elbow Method
 5. Applied K-Means and visualised the segments
 
+## 📈 Visualisations
+
+### Choosing K
+![Elbow Method](elbow.png)
+
+K = 3 was chosen: the curve flattens gradually after this, and three segments are easy to act on.
+
+### Customer Segments
+![Recency vs Frequency](clusters.png)
+
+### Customers per Segment
+![Customers per cluster](cluster_counts.png)
+
+**Cluster 0:** High-Value Loyal · **Cluster 1:** At-Risk / Inactive · **Cluster 2:** Regular
+
 ## 📊 Results
 | Segment | Customers | Behaviour | Recommended action |
 |---|---|---|---|
